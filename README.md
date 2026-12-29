@@ -507,3 +507,8 @@ Founder & AI Engineer
 
 Instagram: [@parsamirmohmadzade](https://www.instagram.com/parsamirmohmadzade/)
 
+
+
+## Windows Installation
+
+See [INSTALLATION.md](INSTALLATION.md) for setup, configuration, start and stop instructions.
