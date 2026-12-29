@@ -1,0 +1,122 @@
+﻿# Secrets and environment files
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*credentials*
+*secrets*
+
+# Python
+venv/
+.venv/
+**/venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Databases and local runtime data
+*.sqlite3
+*.sqlite3-*
+*.db
+celerybeat-schedule*
+**/media/
+**/user_uploads/
+**/sandbox/jobs/
+**/sandbox-artifacts/
+
+# Node / Next.js
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+**/out/
+.turbo/
+*.tsbuildinfo
+.vercel/
+
+# Backups and temporary files
+_backups/
+_removal_backups/
+_repair_backups/
+backups/
+backup/
+**/*backup*/
+**/*.bak
+**/*.bak.*
+*.before-*
+*.before_*
+*.backup-*
+*.backup_*
+*.tmp
+*.log
+
+# Local models and speech test assets
+*.gguf
+*.ggml
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.bin
+backend/_voice_asr_test/
+
+# Build outputs and generated artifacts
+dist/
+build/
+coverage/
+artifacts/
+*.zip
+*.exe
+*.msi
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local voice experiments
+_voice_wakeword_lab/
+*.tar.bz2
+
+# User data and runtime-generated workspaces
+backend/project-snapshots/
+backend/user_workspaces/
+backend/backups/
+backend/backup/
+backend/media/
+backend/db.sqlite3*
+
+# Temporary development backups
+**/*.backup
+**/*.bak
+**/*.bak.*
+**/*.backup-*
+**/*.gmail-backup*
+**/*.before-*
+**/*.before_*
+
+# Temporary inspection and patch scripts
+backend/_*.py
+
+# Any remaining backup-named files
+**/*backup*
+**/*Backup*
+**/*BACKUP*
+
+# Backup files with .bak extensions
+**/*.bak
+**/*.bak-*
+**/*.bak_*
+**/*.audit-backup

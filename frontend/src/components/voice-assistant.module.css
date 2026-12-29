@@ -1,0 +1,111 @@
+﻿.root {
+  position: fixed;
+  right: 28px;
+  bottom: 26px;
+  z-index: 9990;
+  font-family: inherit;
+}
+
+.launcher {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border: 1px solid rgba(180, 150, 255, .45);
+  border-radius: 50%;
+  color: white;
+  background: linear-gradient(145deg, #51466f, #302747 65%, #211b35);
+  box-shadow: 0 8px 35px rgba(80, 60, 130, .35),
+    inset 0 1px 0 rgba(255,255,255,.2);
+  cursor: pointer;
+  transition: background .2s ease, box-shadow .2s ease;
+}
+
+.launcher:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.enabled {
+  border-color: rgba(34, 211, 238, .8);
+  background: linear-gradient(145deg, #13a6ad, #176b83 65%, #25416f);
+  box-shadow: 0 8px 35px rgba(34, 211, 238, .35),
+    0 0 24px rgba(34, 211, 238, .2);
+}
+
+.launcherGlow {
+  position: absolute;
+  inset: -6px;
+  border: 1px solid rgba(167, 139, 250, .24);
+  border-radius: 50%;
+  animation: orbit 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.enabled .launcherGlow {
+  border-color: rgba(34, 211, 238, .55);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.processing .launcherGlow {
+  border-color: rgba(250, 204, 21, .8);
+  animation: pulse .65s ease-in-out infinite;
+}
+
+.speaking .launcherGlow {
+  border-color: rgba(167, 139, 250, .9);
+  animation: pulse .9s ease-in-out infinite;
+}
+
+.statusDot {
+  position: absolute;
+  right: 2px;
+  bottom: 2px;
+  width: 11px;
+  height: 11px;
+  border: 2px solid #111426;
+  border-radius: 50%;
+  background: #77758c;
+}
+
+.enabled .statusDot {
+  background: #34d399;
+  box-shadow: 0 0 10px #34d399;
+}
+
+.processing .statusDot {
+  background: #facc15;
+  box-shadow: 0 0 10px #facc15;
+}
+
+.speaking .statusDot {
+  background: #a78bfa;
+  box-shadow: 0 0 10px #a78bfa;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.13);
+    opacity: .55;
+  }
+}
+
+@keyframes orbit {
+  50% {
+    transform: scale(1.08);
+    opacity: .5;
+  }
+}
+
+@media (max-width: 520px) {
+  .root {
+    right: 16px;
+    bottom: 17px;
+  }
+
+  .launcher {
+    width: 54px;
+    height: 54px;
+  }
+}
