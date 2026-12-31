@@ -339,30 +339,30 @@ The following is a high-level view of the main application directories. Exact co
 
 ```text
 OmniAI/
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ accounts/
-â”‚   â”œâ”€â”€ ai_engine/
-â”‚   â”œâ”€â”€ config/
-â”‚   â”œâ”€â”€ gmail_integration/
-â”‚   â”œâ”€â”€ memory/
-â”‚   â”œâ”€â”€ projects/
-â”‚   â”œâ”€â”€ sandbox/
-â”‚   â”œâ”€â”€ tasks/
-â”‚   â”œâ”€â”€ toolkit/
-â”‚   â”œâ”€â”€ user_workspaces/
-â”‚   â”œâ”€â”€ workflows/
-â”‚   â””â”€â”€ manage.py
-â”‚
-â”œâ”€â”€ frontend/
-â”‚   â”œâ”€â”€ public/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ app/
-â”‚   â”‚   â”œâ”€â”€ components/
-â”‚   â”‚   â””â”€â”€ lib/
-â”‚   â””â”€â”€ package.json
-â”‚
-â”œâ”€â”€ README.md
-â””â”€â”€ .gitignore
+├── backend/
+│   ├── accounts/
+│   ├── ai_engine/
+│   ├── config/
+│   ├── gmail_integration/
+│   ├── memory/
+│   ├── projects/
+│   ├── sandbox/
+│   ├── tasks/
+│   ├── toolkit/
+│   ├── user_workspaces/
+│   ├── workflows/
+│   └── manage.py
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── app/
+│   │   ├── components/
+│   │   └── lib/
+│   └── package.json
+│
+├── README.md
+└── .gitignore
 ```
 
 Local virtual environments, dependency folders, databases, uploaded media, generated artifacts, model weights, logs, and backups should remain outside version control.
